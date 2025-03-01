@@ -1,7 +1,3 @@
-Welcome to the AI Kit wiki! Please feel free to help edit and build upon this wiki. 
-
-## Installation & Set-up
-
 The easiest installation is by downloading the AI Kit package from the MODX package provider. To build from source, [follow the steps here](https://github.com/modmore/AIKit?tab=readme-ov-file#installing-from-source). 
 
 Once installed, you will need to do a few things. 
@@ -10,7 +6,7 @@ Once installed, you will need to do a few things.
 2. Optionally, configure the built-in Vector Database support 
 3. Get creative!
 
-### Configure your LLM
+## Configure your LLM
 
 The LLM (large language model) is what drives the AIKit assistant and functionality. We natively support the [OpenAI Platform](https://platform.openai.com/), specifically using the **Chat Completions** API, which has wide compatibility with other LLMs. Like [Google Gemini](https://ai.google.dev/), [Deepseek Platform](https://platform.deepseek.com), and [Mistral](https://console.mistral.ai/). 
 
@@ -22,7 +18,7 @@ AI Kit has been verified with:
 - [Claude 3.7 Sonnet via OpenRouter](https://openrouter.ai/anthropic/claude-3.7-sonnet), using the OpenAI adapter
 - Mistral "La Plateforme", using the Mistral adapter. 
 
-### Configure your Vector Storage
+## Configure your Vector Storage
 
 To make your AI Assistant knowledgeable about your site, we offer a few tools. 
 
@@ -32,7 +28,7 @@ That works far better, is using a Vector Store (RAG). The vector store indexes y
 
 AI Kit currently supports [Pinecone](https://www.pinecone.io/) which offers a decently sized free plan. We expect to add others in the future and welcome pull requests, too!
 
-### Get creative! 
+## Get creative! 
 
 Now you should be ready to go!
 
