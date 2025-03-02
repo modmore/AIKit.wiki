@@ -18,6 +18,7 @@ Note that Claude 3.5 does not support function calls, limiting its capabilities 
 Required configuration for OpenRouter:
 
 - `aikit.model`: `modmore\AIKit\LLM\Models\OpenAI`
+- `aikit.openai_endpoint`: `https://openrouter.ai/api/v1/`
 - `aikit.openai_api_key`: your API Key from the OpenRouter dashboard. 
 - `aikit.openai_model`: a valid model [from here](https://openrouter.ai/models) - e.g. anthropic/claude-3.7-sonnet
 
