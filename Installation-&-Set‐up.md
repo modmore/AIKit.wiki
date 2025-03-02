@@ -16,7 +16,8 @@ AI Kit has been verified with:
 
 - OpenAI Chat Completions (default), using the OpenAI adapter
 - [Claude 3.7 Sonnet via OpenRouter](https://openrouter.ai/anthropic/claude-3.7-sonnet), using the OpenAI adapter
-- Mistral "La Plateforme", using the Mistral adapter. 
+- Mistral "La Plateforme", using the OpenAILegacy adapter. 
+- Deepseek Platform, using the OpenAILegacy adapter. 
 
 ## Configure your Vector Storage
 
