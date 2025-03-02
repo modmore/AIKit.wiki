@@ -3,6 +3,7 @@ OpenAI is the main and original integration through the Chat Completions API.
 Required configuration for OpenAI:
 
 - `aikit.model`: `modmore\AIKit\LLM\Models\OpenAI`
+- `aikit.openai_endpoint`: `https://api.openai.com/v1/`
 - `aikit.openai_api_key`: your API Key from the [OpenAI Platform](https://platform.openai.com/)
 - `aikit.openai_model`: a valid model [from here](https://platform.openai.com/docs/models) - e.g. [gpt-4o-mini](https://platform.openai.com/docs/models#gpt-4o-mini)
 
